@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    height:100vh;
+    background-color: rgb(250, 248, 244);
+    display:flex;
+    justify-content: center;
+    align-items:flex-start;
+}
+
+#outer{
+    margin-top: 30vh;
+}
+#grey_por{
+    margin-top: 27px;
+    margin-left:30px;
+    height:2px;
+    width:130px;
+    background-color: rgb(184, 181, 181) ;
+}
+
+#blue_por{
+    height:2px;
+    width:52px;
+    background-color: rgb(10, 102, 194);
+    animation: movingblue 0.5s ease-in-out 0s infinite alternate;
+}
+
+@keyframes movingblue {
+    0% {
+        transform: translateX(0px);
+    }
+    100% {
+        transform: translateX(78px);
+    }
+}
